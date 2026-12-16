@@ -1,0 +1,13 @@
+{
+  "monthly_budget": 12000.0,
+  "expenses": [
+    {
+      "id": 1,
+      "type": "expense",
+      "title": "Lunch",
+      "amount": 250.0,
+      "category": "Study",
+      "date": "2006-12-23"
+    }
+  ]
+}
